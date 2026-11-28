@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GroceryKo | Ang Listahan</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="card">
+        <header class="card-header">
+            <span class="app-tag">GROCERYKO</span>
+            <h2>Grocery Item List</h2>
+            <p>Add items and quantities to save them in your browser</p>
+        </header>
+
+        <!-- Grocery List Section -->
+        <section id="grocerySection" class="card-body">
+            <div class="field-row">
+                <div class="field-grow">
+                    <label for="item_name">Item Name</label>
+                    <input type="text" id="item_name">
+                </div>
+
+                <div class="field-small">
+                    <label for="item_qty">Quantity</label>
+                    <input type="number" id="item_qty" min="1">
+                </div>
+            </div>
+
+            <div class="btn-group">
+                <button type="button" onclick="addItem()">Add Item</button>
+                <button type="button" class="btn-outline" onclick="clearList()">Clear List</button>
+            </div>
+
+            <hr class="divider">
+
+            <h2 class="list-title">ANG LISTAHAN</h2>
+            <ul id="groceryList"></ul>
+
+            <p class="footer-link">
+                <a href="login.html">Back to Log In</a>
+            </p>
+        </section>
+    </main>
+
+    <!-- External JS -->
+    <script src="js/list.js"></script>
+</body>
+</html>

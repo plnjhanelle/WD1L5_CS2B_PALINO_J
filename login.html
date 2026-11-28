@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GroceryKo | Log In</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="card">
+        <header class="card-header">
+            <span class="app-tag">GROCERYKO</span>
+            <h2>User Log In</h2>
+            <p>Enter your credentials to open Ang Listahan</p>
+        </header>
+
+        <!-- User Login Section -->
+        <section id="loginsection" class="card-body">
+            <div class="field">
+                <label for="login_uname">Username</label>
+                <input type="text" id="login_uname" required>
+            </div>
+
+            <div class="field">
+                <label for="login_pword">Password</label>
+                <input type="password" id="login_pword" required>
+            </div>
+
+            <div class="btn-group">
+                <button type="button" onclick="loginUser()">Log In</button>
+            </div>
+
+            <p id="logMessage" class="status-msg"></p>
+
+            <p class="footer-link">
+                No account yet? <a href="register.html">Register first</a>
+            </p>
+        </section>
+    </main>
+
+    <!-- External JS -->
+    <script src="js/log.js"></script>
+</body>
+</html>
